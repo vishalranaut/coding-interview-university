@@ -9,3 +9,7 @@ Preview a local copy with one completed task between two open tasks. Check that 
 ## Topic anchors
 
 Open links for arrays and trees from the contents. Confirm each scrolls to the correct topic even after inserting another heading.
+
+## Translation entry points
+
+Select a translated edition. Follow its return link and verify that it reaches the original English guide.
