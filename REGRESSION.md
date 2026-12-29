@@ -17,3 +17,7 @@ Select a translated edition. Follow its return link and verify that it reaches t
 ## Practice resource access
 
 Open a practice problem in a signed-out window. Check whether the problem statement is available and flag any unmarked payment requirement.
+
+## Video references
+
+Open a lecture with a timestamp and compare the first minute with the listed topic. Flag removed videos and unrelated playlist redirects.
