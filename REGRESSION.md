@@ -13,3 +13,7 @@ Open links for arrays and trees from the contents. Confirm each scrolls to the c
 ## Translation entry points
 
 Select a translated edition. Follow its return link and verify that it reaches the original English guide.
+
+## Practice resource access
+
+Open a practice problem in a signed-out window. Check whether the problem statement is available and flag any unmarked payment requirement.
